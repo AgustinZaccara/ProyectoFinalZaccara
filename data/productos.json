@@ -1,0 +1,17 @@
+[
+  { "id": 101, "nombre": "Whey Protein Concentrada (1kg)", "precio": 58900, "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_972109-MLA99983155805_112025-F.webp", "oferta": true },
+  { "id": 102, "nombre": "Creatina Monohidratada Pura (300g)", "precio": 34500, "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_b62840d128e2464a98e5fc203f10384a_638717584034746552_0_l.webp", "oferta": false },
+  { "id": 103, "nombre": "Pre-Workout Xtreme Foco", "precio": 48000, "imagen": "https://acdn-us.mitiendanube.com/stores/003/703/137/products/prework-hd-a258bf5abcc4937afa17285819966318-640-0.webp", "oferta": true },
+  { "id": 104, "nombre": "BCAA's 2:1:1 Aminoácidos (300g)", "precio": 39500, "imagen": "https://www.army.com.ar/images/thumbs/0001591_mtor-bcaa-270gr.jpeg", "oferta": false },
+  { "id": 105, "nombre": "Quemador de Grasa Termogénico", "precio": 62000, "imagen": "https://www.farmacialeloir.com.ar/img/articulos/ena_ripped_burn_complex_quemador_de_grasas_termogenico.jpg", "oferta": false },
+  { "id": 106, "nombre": "Omega 3 Cápsulas (120 unidades)", "precio": 28900, "imagen": "https://acdn-us.mitiendanube.com/stores/002/590/783/products/prote-3kg-8-74df485ef52bd37dc517500819651842-1024-1024.webp", "oferta": true },
+  { "id": 107, "nombre": "Multivitamínico Performance", "precio": 19500, "imagen": "https://www.farmaciassanchezantoniolli.com.ar/1500-medium_default/enaccion-multivitaminico-tabs-x-30.jpg", "oferta": false },
+  { "id": 108, "nombre": "Glutamina Micronizada (500g)", "precio": 31800, "imagen": "https://acdn-us.mitiendanube.com/stores/895/464/products/l-glutamine-300-g-star-nutrition-076839469e38b314f917424975542200-1024-1024.webp", "oferta": true },
+  { "id": 109, "nombre": "Gainer Mass XXL (3kg)", "precio": 85000, "imagen": "https://acdn-us.mitiendanube.com/stores/001/354/710/products/medidas-tienda-nube-recuperado-161247f58bf8be71b717030098040497-640-0.webp", "oferta": false },
+  { "id": 110, "nombre": "Citrulina Malato (250g)", "precio": 41200, "imagen": "https://fullgas.org/2131-thickbox_default/citrulina-malato-en-comprimidos-21-150-comp.webp", "oferta": true },
+  { "id": 111, "nombre": "Barra de Proteína (Caja x 12)", "precio": 29900, "imagen": "https://www.farmacialeloir.com.ar/img/articulos/ena_protein_bar.jpg", "oferta": false },
+  { "id": 112, "nombre": "Magnesio Quelato (60 cápsulas)", "precio": 21500, "imagen": "https://farmacityar.vtexassets.com/arquivos/ids/256368/240277_suplemento-dietario-quelat-citrato-magnesio-400-x-30-comp_imagen-1.jpg", "oferta": true },
+  { "id": 113, "nombre": "Taurina Pura (200g)", "precio": 24000, "imagen": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/jrw/jrw15020/l/35.jpg", "oferta": false },
+  { "id": 114, "nombre": "Proteína Vegana Sabor Chocolate (1kg)", "precio": 55000, "imagen": "https://http2.mlstatic.com/D_NQ_NP_928733-MLU71900521382_092023-O.webp", "oferta": true },
+  { "id": 115, "nombre": "ZMA (Zinc, Magnesio, B6)", "precio": 32500, "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_df764f202aae43ff806df8a43e7bc22b_638487093931631509_0_m.webp", "oferta": false }
+]
